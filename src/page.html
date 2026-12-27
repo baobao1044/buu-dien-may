@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#93ceff">
+  <meta name="description" content="Một chuyến thư qua mấy tầng mây, chỉ dành riêng cho Q Anh.">
+  <title>Q Anh ơi, có thư nè! · Bưu điện Mây</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff486a' d='M16 29C-11 11 6-6 16 7C26-6 43 11 16 29'/%3E%3C/svg%3E">
+  <!-- styles -->
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path stroke="none" fill="currentColor" d="M12 21.6C9.5 19.3 1 14 1 7.8 1 1.3 8.4 0 12 5.1 15.6 0 23 1.3 23 7.8c0 6.2-8.5 11.5-11 13.8Z"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-6.7-6.7L20 12l-6.7 6.7"/>
+      </symbol>
+      <symbol id="previous" viewBox="0 0 24 24">
+        <path d="m14.8 5-7 7 7 7"/>
+      </symbol>
+      <symbol id="next" viewBox="0 0 24 24">
+        <path d="m9.2 5 7 7-7 7"/>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"/>
+      </symbol>
+      <symbol id="restart" viewBox="0 0 24 24">
+        <path d="M3.6 4.6v5.6h5.6M4 10a8.4 8.4 0 1 1 .7 6"/>
+      </symbol>
+      <symbol id="rotate" viewBox="0 0 24 24">
+        <path d="M3 9a9.6 9.6 0 0 1 18.3.4M21.4 5v4.8h-4.8m4.4 5.4a9.6 9.6 0 0 1-18.3-.4M2.6 19v-4.8h4.8"/>
+      </symbol>
+      <symbol id="orbit" viewBox="0 0 28 28">
+        <path d="m14 2.5 7.7 4.4v9L14 20.4l-7.7-4.5v-9zM6.5 7l7.5 4.4 7.5-4.3M14 11.4V20"/>
+        <path d="M3.7 12.8c-1.8 1.4-2.6 3-2.6 4.5C1.1 21 7 24 14 24s12.9-3 12.9-6.7c0-1.5-.8-3-2.6-4.5M12.8 21l2.4 3-2.4 2.8"/>
+      </symbol>
+      <symbol id="save" viewBox="0 0 24 24">
+        <path d="M12 3v12m-5-5 5 5 5-5M3.5 15.5v2.9c0 1.4.9 2.1 2.2 2.1h12.6c1.3 0 2.2-.7 2.2-2.1v-2.9"/>
+      </symbol>
+      <symbol id="mail" viewBox="0 0 30 26">
+        <rect x="1" y="4" width="28" height="19" rx="3.8" fill="currentColor" stroke="none"/>
+        <path stroke="var(--seal)" stroke-width="1.7" d="m2 6 13 9L28 6"/>
+        <path stroke="none" fill="var(--seal)" d="M15 19c-10.2-7.2-2.9-11 0-7.2 2.9-3.8 10.2 0 0 7.2Z"/>
+      </symbol>
+      <symbol id="twinkle" viewBox="0 0 36 44">
+        <path fill="currentColor" stroke="none" d="M18 0C20.4 15.2 21 18.7 36 22 21 25.3 20.4 28.8 18 44 15.6 28.8 15 25.3 0 22 15 18.7 15.6 15.2 18 0Z"/>
+      </symbol>
+      <symbol id="underline" viewBox="0 0 400 30">
+        <path stroke="none" fill="currentColor" d="M4 23C75 2 296-9 393 10c5 1 6 4 1 4C269 6 142 11 12 29 1 30-5 26 4 23Z"/>
+        <path stroke="none" fill="currentColor" d="M81 29c54-14 172-15 212-11 6 1 5 3-1 3-73-1-150 3-211 8Z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="gift" id="gift" data-step="0">
+    <div class="sky" aria-hidden="true">
+      <img data-art="sky" alt="">
+      <div class="sunset"></div>
+      <div class="sparkles"></div>
+      <div class="edge-trail">
+        <svg viewBox="0 0 330 210" class="route">
+          <path d="M-30 135C60 109 99 6 153 51c37 31-8 67-43 33C69 44 173 3 269 144"/>
+        </svg>
+        <img data-art="mail" alt="">
+      </div>
+    </div>
+
+    <header class="masthead">
+      <button class="brand" title="Về đầu câu chuyện" aria-label="Bưu điện Mây, về đầu câu chuyện">
+        <svg class="mark" viewBox="0 0 76 52" aria-hidden="true">
+          <g stroke="#274372" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+            <path fill="#fff9ee" d="M23 19C14 18 6 9 3 10c-3 1-1 9 5 13-4 1-3 7 5 10-1 3 1 7 10 7Zm30 0c9-1 17-10 20-9s1 9-5 13c4 1 3 7-5 10 1 3-1 7-10 7Z"/>
+            <path fill="none" d="m8 23 6 3m-1 7 4 1m51-11-6 3m1 7-4 1"/>
+            <rect x="18" y="11" width="40" height="31" rx="5.2" fill="#fffbf1"/>
+            <path fill="#ffddcc" d="m20 40 18-14 18 14"/>
+            <path fill="#fffaf2" d="M19 14 35 27c1.9 1.6 4.1 1.6 6 0l16-13"/>
+            <path fill="#ff5065" stroke="#ec3d58" stroke-width="1.6" d="M38 34C23 24 34 19 38 24c4-5 15 0 0 10Z"/>
+          </g>
+        </svg>
+        Bưu điện Mây
+      </button>
+      <div class="tools">
+        <button class="glass audio-toggle" aria-pressed="false">
+          <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="audio-label">Bật nhạc</span>
+        </button>
+        <button class="glass round" id="menu-open" aria-haspopup="dialog" aria-label="Xem các chương" title="Các chương">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h12"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="pages">
+        <section data-title="Chuyến thư đặc biệt" data-thumb="pilot">
+          <h1 class="headline cover" tabindex="-1">
+            <span>Q Anh ơi,<svg class="flourish" viewBox="0 0 82 67" aria-hidden="true">
+              <path d="M8 33C2 20 6 0 11 2c4 2 3 14 1 30-1 5-3 5-4 1ZM26 40C31 25 51 8 55 13c5 7-18 23-25 29-3 2-5 2-4-2ZM41 55c16-6 36-9 37-2 1 6-24 6-36 6-6 0-5-2-1-4Z"/>
+            </svg></span>
+            <span>có thư nè!<svg class="underline" aria-hidden="true"><use href="#underline"/></svg></span>
+          </h1>
+          <p>Có người nhờ Gấu bay qua mấy tầng mây<br class="wide"> để gửi tận tay cậu một lá thư.</p>
+          <button class="cta" data-next>
+            <svg class="letter-icon" aria-hidden="true"><use href="#mail"/></svg>
+            Mở thư
+            <svg class="go" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </section>
+
+        <section data-title="Lá thư của tui" data-thumb="mail" hidden>
+          <h1 class="headline salutation" tabindex="-1">Gửi Q Anh,</h1>
+          <p>Hồi trước, thấy gì vui là tui cười. Giờ tui vừa cười vừa nghĩ: “Phải kể Q Anh nghe mới được!”</p>
+          <p>Chuyện bé xíu thôi mà có cậu cười chung, tự dưng vui gấp đôi.</p>
+          <div class="signature">Bồ của cậu <svg aria-hidden="true"><use href="#heart"/></svg></div>
+          <button class="cta" data-next>Còn quà nữa <svg class="go" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </section>
+
+        <section data-title="Hũ thính nhà làm" data-thumb="jar" hidden>
+          <h1 class="headline" tabindex="-1">
+            <span>Hũ thính</span>
+            <span>nhà làm!<svg class="underline" aria-hidden="true"><use href="#underline"/></svg></span>
+          </h1>
+          <p id="flirt" aria-live="polite">“Nếu nhớ cậu mà được tính là tập thể dục, giờ tui có sáu múi rồi á.”</p>
+          <button class="cta" data-next>Còn một điều <svg class="go" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </section>
+
+        <section data-title="Tỏ tình lần nữa" data-thumb="bouquet" hidden>
+          <h1 class="headline" tabindex="-1">
+            <span>Q Anh à,</span>
+            <span>tui yêu cậu!</span>
+          </h1>
+          <p>Biết là mình thành đôi rồi, mà tui vẫn muốn tỏ tình thêm lần nữa.</p>
+          <p>Cậu làm bồ tui hôm nay, ngày mai, rồi thêm thiệt nhiều ngày mai nữa nha?</p>
+          <button class="cta" data-next><svg aria-hidden="true"><use href="#heart"/></svg> Ừ, nắm tay nè!</button>
+        </section>
+
+        <section data-title="Vé bay đôi" data-thumb="heart" hidden>
+          <h1 class="headline" tabindex="-1">
+            <span>Tụi mình</span>
+            <span>bay có đôi!</span>
+          </h1>
+          <p>Vé này không có ngày hết hạn. Bữa nào mỏi cánh, mình đáp xuống ăn kem rồi nắm tay bay tiếp ha.</p>
+          <div class="actions">
+            <a class="cta" id="save-ticket" download="Ve-bay-doi-Q-Anh.png"><svg aria-hidden="true"><use href="#save"/></svg> Lưu vé đôi</a>
+            <button class="again"><svg aria-hidden="true"><use href="#restart"/></svg> Đọc lại</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="artwork">
+        <div class="orbit" aria-hidden="true">
+          <svg class="route" viewBox="0 0 760 690">
+            <path d="M550 330C610 405 738 363 776 287 884 134 761 131 753 217 698 135 626 243 776 287 860 313 955 209 1090 236"/>
+          </svg>
+          <img class="floater airletter" data-art="mail" alt="">
+          <img class="floater heart-one" data-art="heart" alt="">
+          <img class="floater heart-two" data-art="heart" alt="">
+          <svg class="star sun-star" aria-hidden="true"><use href="#twinkle"/></svg>
+          <svg class="star wing-star" aria-hidden="true"><use href="#twinkle"/></svg>
+          <svg class="star tail-star" aria-hidden="true"><use href="#twinkle"/></svg>
+        </div>
+        <div class="objects">
+          <button class="object" id="pilot" aria-label="Xem mô hình 3D của Gấu" aria-haspopup="dialog">
+            <img class="figure" data-art="pilot" alt="Gấu đeo kính phi công, choàng khăn đỏ, vẫy tay trên chiếc máy bay chở thư">
+            <span class="hint glass"><svg aria-hidden="true"><use href="#orbit"/></svg> Xem 3D</span>
+          </button>
+          <button class="object" id="letter" aria-label="Lật thư xem tái bút" aria-pressed="false" hidden>
+            <img class="figure" data-art="letter" alt="Phong thư mở, bên trong có một trái tim">
+            <span class="postscript">
+              <span>Tái bút</span>
+              Tui thương cậu nhiều hơn hôm qua. Mai đọc lại câu này vẫn đúng nha!
+              <svg aria-hidden="true"><use href="#heart"/></svg>
+            </span>
+            <span class="hint glass"><svg aria-hidden="true"><use href="#rotate"/></svg> Lật thư</span>
+          </button>
+          <button class="object" id="jar" aria-label="Lắc hũ để bốc câu thính khác" hidden>
+            <img class="figure" data-art="jar" alt="Hũ thủy tinh đựng đầy trái tim nhỏ">
+            <span class="hint glass"><svg aria-hidden="true"><use href="#rotate"/></svg> Lắc hũ</span>
+          </button>
+          <button class="object" id="flowers" aria-label="Nhận bó hoa" aria-pressed="false" hidden>
+            <img class="figure" data-art="bouquet" alt="Bó tulip hồng và đỏ thắt nơ">
+            <span class="flower-note">Hoa của cậu. Người tặng cũng của cậu luôn!</span>
+            <span class="hint glass"><svg aria-hidden="true"><use href="#heart"/></svg> Nhận hoa</span>
+          </button>
+          <div class="object" id="souvenir" hidden>
+            <img class="figure" id="ticket" alt="Vé bay đôi của Q Anh và tui. Hai ghế sát bên nhau, có giá trị mãi mãi.">
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="navigation" aria-label="Chuyển chương">
+      <button class="glass round" id="back" aria-label="Chương trước" disabled>
+        <svg aria-hidden="true"><use href="#previous"/></svg>
+      </button>
+      <div class="stops"></div>
+      <button class="glass round" id="forward" aria-label="Chương sau">
+        <svg aria-hidden="true"><use href="#next"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <dialog id="chapters" aria-labelledby="chapters-title">
+    <div class="menu-panel">
+      <button class="round glass dismiss" aria-label="Đóng mục lục"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="chapters-title">Hành trình của Gấu</h2>
+      <div class="chapter-links"></div>
+    </div>
+  </dialog>
+
+  <dialog id="viewer" aria-labelledby="pilot-title">
+    <div class="viewer-panel">
+      <button class="round glass dismiss" aria-label="Đóng mô hình 3D"><svg aria-hidden="true"><use href="#close"/></svg></button>
+      <h2 id="pilot-title">Cơ trưởng Gấu</h2>
+      <p id="pilot-help" role="status">Gấu đang cất cánh…</p>
+      <div class="hangar">
+        <img data-art="pilot" alt="">
+        <canvas aria-label="Mô hình 3D Gấu lái máy bay" aria-describedby="pilot-help" tabindex="0"></canvas>
+      </div>
+      <div class="rotator">
+        <button class="round glass" id="turn-left" aria-label="Xoay trái"><svg aria-hidden="true"><use href="#previous"/></svg></button>
+        <button class="glass" id="reset-view"><svg aria-hidden="true"><use href="#restart"/></svg> Góc ban đầu</button>
+        <button class="round glass" id="turn-right" aria-label="Xoay phải"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+  <div class="effects" aria-hidden="true"></div>
+  <div role="status" id="toast" hidden></div>
+  <noscript>Q Anh ơi, bật JavaScript để mở lá thư của tui nha!</noscript>
+  <!-- story -->
+  <!-- licenses -->
+</body>
+</html>
